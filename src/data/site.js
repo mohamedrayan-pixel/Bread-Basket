@@ -38,9 +38,9 @@ const priced = (rows) => rows.map(([name, price]) => (price ? { name, price } : 
 
 export const MENU = [
   { id: 'breads', name: 'Freshly Baked Breads', items: [
-    { name: 'Milk Bread' }, { name: 'Wheat Bread', price: '₹40–₹50' }, { name: 'Salt Bread' }, { name: 'Wholemeal Bread' } ] },
+    { name: 'Milk Bread' }, { name: 'Wheat Bread' }, { name: 'Salt Bread' }, { name: 'Wholemeal Bread' } ] },
   { id: 'cookies', name: 'Cookies & Rusks', items: [
-    { name: 'Sweet Rusk' }, { name: 'Wheat Rusk', price: '₹100–₹150' }, { name: 'Milk Rusk' }, { name: 'Baby Rusk' },
+    { name: 'Sweet Rusk' }, { name: 'Wheat Rusk' }, { name: 'Milk Rusk' }, { name: 'Baby Rusk' },
     { name: 'Ooty Varkey' }, { name: 'Assorted Cookies' } ] },
   { id: 'dry', name: 'Signature Dry Cakes', items: list(
     'Wheat Eggless', 'Swiss Roll', 'Mello Cake', 'Chocolate Swiss Roll', 'Butter Roll', 'Choco Vanilla',
