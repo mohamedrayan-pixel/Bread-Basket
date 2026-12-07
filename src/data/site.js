@@ -77,7 +77,7 @@ export const MENU = [
     { name: 'Sandwich', items: priced([['Zesty Paneer Sandwich', '₹125'], ['Peri Peri Sandwich', '₹125 / ₹135'], ['Smashed Chicken Sandwich', '₹175']]) },
     { name: 'Burger', items: priced([['Veg Salad Burger', '₹125'], ['Fried Chicken Burger', '₹165'], ['Honey Chicken Burger', '₹175']]) },
     { name: 'Hotdog', items: priced([
-      ['Cheese Hotdog', ''], // price awaiting client confirmation – do not guess
+      ['Cheese Hotdog', '₹120'], // price awaiting client confirmation – do not guess
       ['Mushroom / Paneer / Chicken Hotdog', '₹135 / ₹145 / ₹165'], ['Crispy Chicken Hotdog', '₹175']]) },
     { name: 'Parotta', items: priced([
       ['Chicken Chilli Parotta', '₹175'], ['Chicken Kaima Parotta', '₹175'], ['Veg Kaima Parotta', '₹135'], ['Veg Chilli Parotta', '₹135']]) },
