@@ -16,7 +16,7 @@ export const SITE = {
   // Contact number printed on the customer bill
   billPhone: '73958 93773',
   // Image paths. Put your photos in /public/images and reference them like '/images/hero.jpg'
-  images: { hero: '', about: '/images/about-bakery.jpeg', cafe: '', logo: '/images/logo.png' },
+  images: { hero: '', about: '/images/about-bakery.jpeg', cafe: '/images/dinein.jpeg', logo: '/images/logo.png' },
 };
 
 export const directionsUrl = (q) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
